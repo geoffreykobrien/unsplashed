@@ -1,8 +1,10 @@
 {
   "domain": "unsplashed",
   "name": "Unsplashed",
+  "categories": ["productivity_information.documents_photos"],
   "codeowners": ["@geoffreykobrien"],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "dependencies": [],
   "documentation": "https://github.com/geoffreykobrien/unsplashed",
   "integration_type": "service",
